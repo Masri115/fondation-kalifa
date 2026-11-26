@@ -177,6 +177,7 @@
     histoire: "notre-histoire",
     drepanocytose: "la-maladie",
     actions: "nos-actions",
+    livre: "le-livre",
     evenements: "evenements",
     temoignages: "temoignages",
     don: "faire-un-don",

@@ -9,7 +9,7 @@
 .nav-burger { display: none !important; }
 
 /* ---------- Repli de la navigation ---------- */
-@media (max-width: 960px) {
+@media (max-width: 1220px) {
   .nav-links-desktop { display: none !important; }
   .nav-burger { display: flex !important; }
 }
@@ -80,3 +80,8 @@
   /* Hero d'accueil : titre légèrement réduit */
   [style*="font-size:clamp(60px,10vw,112px)"] { font-size: 52px !important; }
 }
+
+/* Menu plein écran : défilable sur les écrans peu hauts, et contenu placé
+   sous la barre de navigation (aucune entrée coupée) */
+#mobile-menu { justify-content: flex-start !important; overflow-y: auto; padding-top: 96px !important; }
+#mobile-menu > * { flex-shrink: 0; }
